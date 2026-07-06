@@ -1,0 +1,6 @@
+{
+  "name": "SWETHA SHOPPING",
+  "description": "A luxury premium e-commerce platform in elegant black and gold, featuring English & Tamil bilingual support, a premium product catalog, advanced filtering, quick-view, custom shopping cart, order tracking timeline, and personalized user profile management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
